@@ -1,4 +1,4 @@
-Software Requirements Specication for Online Voting System
+* Software Requirements Specication for Online Voting System
 Prepared by
 Adnan Shishir (1711337042)
 Sadia Iqbal (1713008042)
