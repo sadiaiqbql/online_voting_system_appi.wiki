@@ -1,1 +1,0 @@
-![file:///C:/Users/Admin/Downloads/Online-Voting-System%20(1).pdf](file:///C:/Users/Admin/Downloads/Online-Voting-System%20(1).pdf)
