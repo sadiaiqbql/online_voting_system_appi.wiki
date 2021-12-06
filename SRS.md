@@ -1,33 +1,16 @@
   # Software Requirements Specication for Online Voting System
 **Prepared by**  
-Shakil Ahmed (1712081042)   
+Adnan Shishir (1711337642)   
 Sadia Iqbal (1713008042)   
-Maliha Afroz Mohona (1711561642)  
-Syed Hasan Raihan (1610851642)  
-Deep Saha (1612285642)      
 
 ***
 
 North South University  
 Dept. of Electrical and Computer Engineering  
-CSE327  
+CSE299  
 Section-4  
-Submitted to Md. Mushfique Anwar (MMA1)  
-9th, July 2021   
-
-
-***
-
-## Revision History   
-
-
-| Revision | Date       | Author(s)           | Description              |                                                                                           
-|----------|------------|---------------------|--------------------------|
-| 1        | 06-07-2021 | S.Iqbal             | Chapter1                 |              
-| 2        | 06-07-2021 | M.A.Mohona          | Chapter2                 |
-| 3        | 06-07-2021 | S.Ahmed             | Chapter3 (Functional)    |                                                                
-| 4        | 06-07-2021 | S.H.Raihan & D.Saha | Chapter3 (Nonfunctional) |
-| 5        | 09-07-2021 |                     | Final Version            |                                                                                         
+Submitted to  
+                                                                                         
 
 
 ***
