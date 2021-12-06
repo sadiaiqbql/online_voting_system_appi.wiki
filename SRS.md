@@ -8,8 +8,8 @@ Sadia Iqbal (1713008042)
 North South University  
 Dept. of Electrical and Computer Engineering  
 CSE299  
-Section-4  
-Submitted to  
+Section-14  
+Submitted to Ahmed Fahmin (AFn1) 
                                                                                          
 
 
